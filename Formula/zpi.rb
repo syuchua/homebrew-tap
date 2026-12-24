@@ -1,28 +1,28 @@
 class Zpi < Formula
   desc "Native Zig terminal coding agent"
   homepage "https://zpi.yuchu.me"
-  version "0.6.1"
+  version "0.6.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/syuchua/zpi/releases/download/v0.6.1/zpi-0.6.1-macos-arm64.tar.gz"
-      sha256 "11656cdccbaa0528510db0d99757e1364bceebb1a7e2fd58b4b96ff181010bb2"
+      url "https://github.com/syuchua/zpi/releases/download/v0.6.2/zpi-0.6.2-macos-arm64.tar.gz"
+      sha256 "b3a45ee2162d00ee7f961863b2157e89f1c70579c1477a3910b1d38a606136d2"
     end
     on_intel do
-      url "https://github.com/syuchua/zpi/releases/download/v0.6.1/zpi-0.6.1-macos-x64.tar.gz"
-      sha256 "2e55d6aacbf474157a9e74b7e4cc08926501b04c671785887d6ef070f658e23a"
+      url "https://github.com/syuchua/zpi/releases/download/v0.6.2/zpi-0.6.2-macos-x64.tar.gz"
+      sha256 "9fcd5f4af0c77a2e05eaaa3ddb8ff4d0b9cc9081775e599bff838a3de41967ee"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/syuchua/zpi/releases/download/v0.6.1/zpi-0.6.1-linux-arm64-gnu.tar.gz"
-      sha256 "1ffe1875146dbc0bf5572df4b38aa8a9f4b55bfdcef0db4567282b441c78baf2"
+      url "https://github.com/syuchua/zpi/releases/download/v0.6.2/zpi-0.6.2-linux-arm64-gnu.tar.gz"
+      sha256 "51ba353c598ee763d3d0082952d8c0580b945d2742043628d8b68736e0eda523"
     end
     on_intel do
-      url "https://github.com/syuchua/zpi/releases/download/v0.6.1/zpi-0.6.1-linux-x64-gnu.tar.gz"
-      sha256 "13813724c931518332ba047c49389374c772b768e0ba3fbac61ec11b3757e7a7"
+      url "https://github.com/syuchua/zpi/releases/download/v0.6.2/zpi-0.6.2-linux-x64-gnu.tar.gz"
+      sha256 "dde590614d63b86c20fdf5fc1abef07ae466463f442337d12f01468a17ff3942"
     end
   end
 
